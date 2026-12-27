@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Gallery | Explore Beyond</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>VISUAL<span>GALLERY.</span></h2>
+    <a href="#gallery">Explore Gallery ↗</a>
+</nav>
+
+<header class="hero">
+    <p class="tagline">✦ THE WORLD THROUGH OUR LENS</p>
+    <h1>Capture the <span>Extraordinary.</span></h1>
+    <p>Discover beautiful moments, places and perspectives.</p>
+    
+    <a href="#gallery" class="explore-btn">Explore Collection ↓</a>
+</header>
+
+<main id="gallery">
+    <div class="section-heading">
+        <div>
+            <p class="tagline">CURATED COLLECTION</p>
+            <h2>Explore Gallery</h2>
+        </div>
+        <span id="imageCount">12 Photos</span>
+    </div>
+
+    <div class="toolbar">
+        <div class="filters">
+            <button class="active" data-category="all">All</button>
+            <button data-category="nature">Nature</button>
+            <button data-category="architecture">Architecture</button>
+            <button data-category="travel">Travel</button>
+            <button data-category="wildlife">Wildlife</button>
+        </div>
+
+        <input type="text" id="searchInput"
+        placeholder="Search photos...">
+    </div>
+
+    <div class="gallery" id="galleryGrid"></div>
+</main>
+
+<div class="lightbox" id="lightbox">
+    <button class="close" id="closeBtn">✕</button>
+    <button class="prev" id="prevBtn">❮</button>
+
+    <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxCounter"></p>
+    </div>
+
+    <button class="next" id="nextBtn">❯</button>
+</div>
+
+<footer>
+    <h2>VISUAL<span>GALLERY.</span></h2>
+    <p>Every picture tells a story.</p>
+    <p>© 2026 Visual Gallery. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
